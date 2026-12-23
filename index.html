@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portoila - Portofolio Adila Putri Anjani</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        darkForest: '#0F1F33',
+                        emeraldDeep: '#132B45',
+                        mintSoft: '#E8F1F8',
+                        accentGreen: '#3B82C4',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container p-4 sm:p-6 md:p-8">
+        <header class="flex flex-wrap items-center justify-between gap-4 mb-6 px-2">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-[#0B2C4D] flex items-center justify-center shadow-sm">
+                    <div class="grid grid-cols-2 gap-1">
+                        <span class="w-1.5 h-1.5 rounded-full bg-blue-200"></span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-blue-200"></span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-blue-200"></span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-blue-200"></span>
+                    </div>
+                </div>
+                <a href="#" class="text-xl font-extrabold tracking-tight text-[#0B2C4D]">porto<span class="text-blue-700">ila</span></a>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-[#0F1F33]">
+                <a href="#profil" class="text-blue-800 font-bold">Profil</a>
+                <a href="#proyek" class="hover:text-blue-800 transition">Proyek</a>
+                <a href="#kontak" class="hover:text-blue-800 transition">Kontak</a>
+            </nav>
+
+            <a href="https://github.com/ongiilaa" target="_blank" rel="noopener" class="flex items-center gap-2 bg-blue-50 border border-blue-300/60 px-3.5 py-1.5 rounded-full hover:bg-blue-100 transition">
+                <span class="w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse"></span>
+                <span class="text-xs font-bold text-[#0B2C4D]">github.com/ongiilaa</span>
+            </a>
+        </header>
+
+        <div class="relative" id="profil">
+            <div class="hidden lg:flex items-center gap-3 absolute left-1 bottom-12 vertical-text-left text-[11px] font-semibold tracking-wider text-slate-600/80 z-20">
+                <span>Scroll ke bawah</span>
+                <span class="w-[1px] h-10 bg-slate-500/50 inline-block"></span>
+            </div>
+
+            <div class="hidden lg:flex items-center gap-3 absolute right-1 bottom-12 vertical-text-right text-[11px] font-semibold tracking-wider text-slate-600/80 z-20">
+                <span>github.com/ongiilaa</span>
+            </div>
+
+            <section class="hero-banner px-6 sm:px-12 pt-8 pb-36 md:pb-44">
+                <div class="hero-glow-top"></div>
+                <div class="hero-circle w-[500px] h-[500px] -top-40 left-1/2 -translate-x-1/2"></div>
+                <div class="hero-circle w-[750px] h-[750px] -top-60 left-1/2 -translate-x-1/2 opacity-60"></div>
+
+                <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="text-xs font-medium text-blue-100/90">
+                        <span>@ongiilaa</span> 
+                    </div>
+
+                    <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight">
+                        Web Portofolio
+                    </h1>
+
+                    <div class="flex items-center gap-2 text-xs font-semibold text-blue-50 bg-white/10 px-3 py-1.5 rounded-full backdrop-blur-sm">
+                        <span>Developer &amp; Mahasiswa</span>
+                    </div>
+                </div>
+            </section>
+
+            <main class="portfolio-card mx-2 sm:mx-8 md:mx-14 -mt-28 md:-mt-32 p-6 sm:p-10 lg:p-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    
+                    <div class="lg:col-span-4 space-y-5 text-center lg:text-left">
+                        <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#0B2C4D] text-xs font-bold tracking-wide">
+                            Mahasiswa &amp; Web Developer
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0B2C4D] leading-tight">
+                            Halo, Saya Adila Putri Anjani<br><span class="text-blue-800">(diloo / ongiilaa)</span>
+                        </h2>
+                        <p class="text-sm text-slate-800/80 leading-relaxed max-w-xs mx-auto lg:mx-0">
+                            Saya suka membangun aplikasi web dan mobile yang bermanfaat. Berikut beberapa proyek yang saya kerjakan dan publikasikan di GitHub.
+                        </p>
+
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-2">
+                            <span class="skill-pill px-3 py-1 rounded-xl text-xs font-semibold">HTML/CSS</span>
+                            <span class="skill-pill px-3 py-1 rounded-xl text-xs font-semibold">JavaScript</span>
+                            <span class="skill-pill px-3 py-1 rounded-xl text-xs font-semibold">Dart/Flutter</span>
+                            <span class="skill-pill px-3 py-1 rounded-xl text-xs font-semibold">C++/SQLite</span>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-4 flex flex-col items-center justify-center">
+                        <div class="avatar-ring-outer w-64 h-64 sm:w-72 sm:h-72 flex flex-col items-center justify-center overflow-hidden">
+                            <div class="avatar-orbit-arc"></div>
+                            <img 
+                                id="mainProfileImg" 
+                                src="bebas.png" 
+                                alt="Foto Profil" 
+                                class="remove-white-bg w-48 sm:w-56 h-48 sm:h-56 object-contain z-10 mt-2"
+                                onerror="this.src='https://placehold.co/300x300/EBF7F0/064E3B?text=Letakkan+bebas.png+disini'"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-4 space-y-4 flex flex-col items-center lg:items-start lg:pl-6">
+                        <div class="w-full space-y-3 text-xs text-[#0F1F33]">
+                            <div class="bg-white/70 border border-blue-200/70 rounded-2xl p-3.5">
+                                <p class="font-bold text-[#0B2C4D]">GitHub</p>
+                                <a href="https://github.com/ongiilaa" target="_blank" rel="noopener" class="text-[11px] text-blue-800 font-mono hover:underline">github.com/ongiilaa</a>
+                            </div>
+                            <div class="bg-white/70 border border-blue-200/70 rounded-2xl p-3.5">
+                                <p class="font-bold text-[#0B2C4D]">Fokus</p>
+                                <p class="text-slate-700/85">Web &amp; Mobile App Development</p>
+                            </div>
+                            <div class="bg-white/70 border border-blue-200/70 rounded-2xl p-3.5">
+                                <p class="font-bold text-[#0B2C4D]">Repositori Publik</p>
+                                <p class="text-slate-700/85">8 proyek di GitHub</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-2 w-full flex gap-3">
+                            <a href="#proyek" class="btn-primary-dark block text-center flex-1 py-3.5 px-6 rounded-2xl text-xs font-bold tracking-wide">
+                                Lihat Proyek
+                            </a>
+                            <a href="https://github.com/ongiilaa" target="_blank" rel="noopener" class="block text-center flex-1 py-3.5 px-6 rounded-2xl text-xs font-bold tracking-wide border border-[#0B2C4D] text-[#0B2C4D] hover:bg-slate-50 transition">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+
+        <section id="proyek" class="mt-12 px-2 sm:px-8">
+            <div class="mb-6 flex items-end justify-between gap-4 flex-wrap">
+                <div>
+                    <h3 class="text-xl font-extrabold text-[#0B2C4D]">Proyek Pilihan</h3>
+                    <p class="text-xs text-slate-600/80 mt-1">Klik proyek untuk melihat penjelasan dan hasil/output.</p>
+                </div>
+                <a href="https://github.com/ongiilaa?tab=repositories" target="_blank" rel="noopener" class="text-xs font-bold text-blue-800 hover:underline">Lihat semua &rarr;</a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <button type="button" class="project-card block w-full text-left bg-white/75 rounded-3xl p-6 border border-blue-200/70 hover:shadow-lg hover:-translate-y-1 transition cursor-pointer" data-project="ui-umkm">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-2xl bg-[#0B2C4D] text-blue-100 flex items-center justify-center font-bold text-sm">UI</div>
+                        <span class="text-[10px] font-bold px-2 py-1 rounded-full bg-blue-50 text-slate-700">UI/UX</span>
+                    </div>
+                    <h4 class="font-bold text-[#0B2C4D] text-sm mb-2">UI-UMKM-MAHASISWA</h4>
+                    <p class="text-xs text-slate-800/80 leading-relaxed">Antarmuka UMKM untuk mahasiswa di sekitar UIN Salatiga. Fokus pada tampilan yang ramah pengguna.</p>
+                    <span class="inline-block mt-4 text-[11px] font-bold text-blue-800">Lihat detail &rarr;</span>
+                </button>
+                <button type="button" class="project-card block w-full text-left bg-white/75 rounded-3xl p-6 border border-blue-200/70 hover:shadow-lg hover:-translate-y-1 transition cursor-pointer" data-project="ollashop">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-2xl bg-[#0B2C4D] text-blue-100 flex items-center justify-center font-bold text-sm">Da</div>
+                        <span class="text-[10px] font-bold px-2 py-1 rounded-full bg-sky-100 text-sky-800">Dart</span>
+                    </div>
+                    <h4 class="font-bold text-[#0B2C4D] text-sm mb-2">ollashop</h4>
+                    <p class="text-xs text-slate-800/80 leading-relaxed">Aplikasi toko/olshop berbasis Dart/Flutter sebagai proyek pengembangan aplikasi mobile.</p>
+                    <span class="inline-block mt-4 text-[11px] font-bold text-blue-800">Lihat detail &rarr;</span>
+                </button>
+                <button type="button" class="project-card block w-full text-left bg-white/75 rounded-3xl p-6 border border-blue-200/70 hover:shadow-lg hover:-translate-y-1 transition cursor-pointer" data-project="swagger-api">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-2xl bg-[#0B2C4D] text-blue-100 flex items-center justify-center font-bold text-sm">JS</div>
+                        <span class="text-[10px] font-bold px-2 py-1 rounded-full bg-yellow-100 text-yellow-800">JavaScript</span>
+                    </div>
+                    <h4 class="font-bold text-[#0B2C4D] text-sm mb-2">swagger-API</h4>
+                    <p class="text-xs text-slate-800/80 leading-relaxed">Proyek dokumentasi dan pengujian API menggunakan Swagger berbasis JavaScript.</p>
+                    <span class="inline-block mt-4 text-[11px] font-bold text-blue-800">Lihat detail &rarr;</span>
+                </button>
+                <button type="button" class="project-card block w-full text-left bg-white/75 rounded-3xl p-6 border border-blue-200/70 hover:shadow-lg hover:-translate-y-1 transition cursor-pointer" data-project="sqlite">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-2xl bg-[#0B2C4D] text-blue-100 flex items-center justify-center font-bold text-sm">C+</div>
+                        <span class="text-[10px] font-bold px-2 py-1 rounded-full bg-indigo-100 text-indigo-800">C++</span>
+                    </div>
+                    <h4 class="font-bold text-[#0B2C4D] text-sm mb-2">Sqlite</h4>
+                    <p class="text-xs text-slate-800/80 leading-relaxed">Eksplorasi implementasi database SQLite menggunakan C++.</p>
+                    <span class="inline-block mt-4 text-[11px] font-bold text-blue-800">Lihat detail &rarr;</span>
+                </button>
+                <button type="button" class="project-card block w-full text-left bg-white/75 rounded-3xl p-6 border border-blue-200/70 hover:shadow-lg hover:-translate-y-1 transition cursor-pointer" data-project="perkopian">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-2xl bg-[#0B2C4D] text-blue-100 flex items-center justify-center font-bold text-sm">PK</div>
+                        <span class="text-[10px] font-bold px-2 py-1 rounded-full bg-blue-50 text-slate-700">Web</span>
+                    </div>
+                    <h4 class="font-bold text-[#0B2C4D] text-sm mb-2">perkopian-new</h4>
+                    <p class="text-xs text-slate-800/80 leading-relaxed">Proyek web bertema perkopian/kafe untuk kebutuhan katalog dan tampilan produk.</p>
+                    <span class="inline-block mt-4 text-[11px] font-bold text-blue-800">Lihat detail &rarr;</span>
+                </button>
+                <a href="https://github.com/ongiilaa?tab=repositories" target="_blank" rel="noopener" class="block bg-[#0B2C4D] rounded-3xl p-6 border border-slate-700 hover:shadow-lg hover:-translate-y-1 transition flex flex-col justify-center">
+                    <p class="text-blue-100 text-xs font-semibold mb-2">Lainnya</p>
+                    <h4 class="font-bold text-white text-lg mb-2">Lihat semua repo</h4>
+                    <p class="text-xs text-blue-100/80 leading-relaxed">Kunjungi profil GitHub saya untuk proyek lainnya.</p>
+                    <span class="mt-4 text-xs font-bold text-blue-100">github.com/ongiilaa &rarr;</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="kontak" class="mt-12 px-2 sm:px-8">
+            <div class="portfolio-card p-6 sm:p-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-5 space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-[#0B2C4D] text-blue-100 text-[11px] font-bold">
+                            Hubungi Saya
+                        </span>
+                        <h3 class="text-2xl font-extrabold text-[#0B2C4D]">Kirim Pesan</h3>
+                        <p class="text-sm text-slate-800/80 leading-relaxed">
+                            Punya pertanyaan, saran, atau ingin berkolaborasi? Kirim pesan lewat formulir ini (akan membuka aplikasi email kamu).
+                        </p>
+                        <div class="pt-3 text-xs text-slate-700/80 space-y-2">
+                            <p><strong>GitHub:</strong> <a href="https://github.com/ongiilaa" target="_blank" rel="noopener" class="font-mono text-blue-800 hover:underline">@ongiilaa</a></p>
+                            <p><strong>Profil:</strong> <span class="text-slate-700">Adila Putri Anjani (diloo)</span></p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <form id="contactForm" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="name" class="block text-xs font-bold text-[#0B2C4D] mb-1.5">Nama Lengkap</label>
+                                    <input type="text" id="name" name="name" required placeholder="Contoh: John Doe" class="form-input w-full px-4 py-3 rounded-2xl text-sm">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-xs font-bold text-[#0B2C4D] mb-1.5">Alamat Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="Contoh: johndoe@email.com" class="form-input w-full px-4 py-3 rounded-2xl text-sm">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-xs font-bold text-[#0B2C4D] mb-1.5">Subjek</label>
+                                <input type="text" id="subject" name="subject" placeholder="Diskusi Proyek / Pertanyaan" class="form-input w-full px-4 py-3 rounded-2xl text-sm">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-xs font-bold text-[#0B2C4D] mb-1.5">Pesan</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Tulis pesan Anda di sini..." class="form-input w-full px-4 py-3 rounded-2xl text-sm resize-none"></textarea>
+                            </div>
+                            <button type="submit" id="submitBtn" class="btn-primary-dark w-full sm:w-auto px-8 py-3.5 rounded-2xl text-xs font-bold tracking-wide">
+                                Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="flex flex-wrap items-center justify-between gap-4 mt-8 px-2 sm:px-8 text-xs font-medium text-slate-600/80">
+            <span>&copy; 2026 Adila Putri Anjani (ongiilaa)</span>
+            <div class="flex items-center gap-4">
+                <a href="https://github.com/ongiilaa" target="_blank" rel="noopener" class="hover:text-blue-800 transition">GitHub</a>
+                <span>Portoila</span>
+            </div>
+        </footer>
+    </div>
+
+    <div id="toast">Pesan berhasil dikirim!</div>
+
+    <div id="projectModal" class="project-modal" aria-hidden="true">
+        <div class="project-modal-backdrop" data-close-modal></div>
+        <div class="project-modal-panel" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+            <div class="project-modal-handle"></div>
+            <div class="flex items-start justify-between gap-4 mb-4">
+                <div>
+                    <span id="projectModalTag" class="inline-block px-2.5 py-1 rounded-full bg-blue-50 text-[#0B2C4D] text-[10px] font-bold tracking-wide mb-2">Proyek</span>
+                    <h3 id="projectModalTitle" class="text-xl sm:text-2xl font-extrabold text-[#0B2C4D] leading-tight">Judul Proyek</h3>
+                    <p id="projectModalStack" class="text-xs text-blue-800 font-semibold mt-1"></p>
+                </div>
+                <button type="button" id="projectModalClose" class="shrink-0 w-9 h-9 rounded-full bg-slate-50 border border-blue-100 text-[#0B2C4D] hover:bg-blue-50 transition flex items-center justify-center" data-close-modal aria-label="Tutup">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <div class="project-modal-media mb-5">
+                <img id="projectModalImage" src="" alt="Screenshot proyek" class="project-modal-image hidden">
+                <div id="projectModalImageFallback" class="project-modal-fallback">
+                    <div class="text-center px-4">
+                        <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-blue-50 text-[#0B2C4D] flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        </div>
+                        <p class="text-sm font-bold text-[#0B2C4D] mb-1">Screenshot belum ditambahkan</p>
+                        <p class="text-xs text-slate-600/80 leading-relaxed">Taruh gambar hasil/output di folder <code class="font-mono text-blue-800">images/</code> lalu sesuaikan nama filenya di <code class="font-mono text-blue-800">script.js</code>.</p>
+                        <p id="projectModalImageHint" class="text-[11px] text-blue-800 font-mono mt-2"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <p class="text-[11px] font-bold tracking-wide text-slate-500/80 uppercase">Tentang Proyek</p>
+                <p id="projectModalDesc" class="text-sm text-slate-800/85 leading-relaxed"></p>
+            </div>
+
+            <div class="flex flex-wrap gap-3 mt-6 pt-5 border-t border-blue-200/70">
+                <a id="projectModalGithub" href="#" target="_blank" rel="noopener" class="btn-primary-dark inline-flex items-center gap-2 px-5 py-3 rounded-2xl text-xs font-bold tracking-wide">
+                    Lihat di GitHub
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+                <button type="button" class="px-5 py-3 rounded-2xl text-xs font-bold tracking-wide border border-blue-200 text-[#0B2C4D] hover:bg-slate-50 transition" data-close-modal>Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

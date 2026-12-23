@@ -1,0 +1,321 @@
+/* Background luar nuansa navy dengan tekstur denim tipis */
+body {
+    background-color: #071423;
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            rgba(255, 255, 255, 0.018) 0px,
+            rgba(255, 255, 255, 0.018) 1px,
+            transparent 1px,
+            transparent 5px
+        ),
+        repeating-linear-gradient(
+            -45deg,
+            rgba(120, 170, 220, 0.02) 0px,
+            rgba(120, 170, 220, 0.02) 1px,
+            transparent 1px,
+            transparent 5px
+        ),
+        radial-gradient(circle at top, #163A5C 0%, #071423 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Kontainer utama bergaya layar/kartu besar */
+.app-container {
+    background-color: #F2F7FB;
+    border: 5px solid rgba(255, 255, 255, 0.25);
+    border-radius: 36px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Banner navy di belakang kartu profil utama */
+.hero-banner {
+    background: linear-gradient(135deg, #0B2C4D 0%, #1A4F7A 50%, #081C33 100%);
+    border-radius: 32px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Tekstur denim tipis di banner */
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            rgba(255, 255, 255, 0.028) 0px,
+            rgba(255, 255, 255, 0.028) 1px,
+            transparent 1px,
+            transparent 4px
+        ),
+        repeating-linear-gradient(
+            -45deg,
+            rgba(170, 205, 235, 0.03) 0px,
+            rgba(170, 205, 235, 0.03) 1px,
+            transparent 1px,
+            transparent 4px
+        );
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Lingkaran dekoratif konsentris di banner */
+.hero-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(107, 163, 214, 0.2) 0%, rgba(107, 163, 214, 0) 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero-glow-top {
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #7EB0DB 0%, rgba(11, 44, 77, 0) 70%);
+    opacity: 0.45;
+    z-index: 1;
+}
+
+/* Kartu Profil Utama dengan efek Glassmorphism Lembut */
+.portfolio-card {
+    background: linear-gradient(135deg, rgba(247, 250, 253, 0.96) 0%, rgba(227, 237, 246, 0.90) 100%);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 32px;
+    box-shadow: 0 25px 50px rgba(11, 44, 77, 0.18), inset 0 0 20px rgba(255, 255, 255, 0.6);
+    position: relative;
+    z-index: 10;
+}
+
+/* Lingkaran podium untuk foto profil di tengah */
+.avatar-ring-outer {
+    border: 1.5px solid rgba(59, 130, 196, 0.4);
+    border-radius: 50%;
+    padding: 18px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.9) 0%, rgba(214, 230, 244, 0.5) 100%);
+    box-shadow: 0 20px 40px rgba(11, 44, 77, 0.12);
+    position: relative;
+}
+
+.avatar-orbit-arc {
+    position: absolute;
+    inset: 12px;
+    border-radius: 50%;
+    border-left: 1.5px solid rgba(11, 44, 77, 0.25);
+    border-bottom: 1.5px solid rgba(59, 130, 196, 0.35);
+    transform: rotate(-35deg);
+    pointer-events: none;
+}
+
+/* Menghilangkan background putih pada foto bebas.jpeg */
+.remove-white-bg {
+    mix-blend-mode: multiply;
+    filter: contrast(1.06) brightness(1.03);
+    transition: transform 0.3s ease;
+}
+
+/* Teks Vertikal di sisi kiri & kanan */
+.vertical-text-left {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+.vertical-text-right {
+    writing-mode: vertical-rl;
+}
+
+/* Badge Keahlian */
+.skill-pill {
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(59, 130, 196, 0.25);
+    color: #0B2C4D;
+    transition: all 0.2s ease;
+}
+.skill-pill:hover {
+    background-color: #123A5F;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+/* Tombol Utama Hijau Dark */
+.btn-primary-dark {
+    background: linear-gradient(135deg, #0B2C4D 0%, #1E5A8A 100%);
+    color: #FFFFFF;
+    box-shadow: 0 12px 24px rgba(11, 44, 77, 0.28);
+    transition: all 0.2s ease;
+}
+.btn-primary-dark:hover {
+    background: linear-gradient(135deg, #04382A 0%, #123A5F 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 28px rgba(11, 44, 77, 0.38);
+}
+
+/* Input Form Kontak */
+.form-input {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 1.5px solid rgba(11, 44, 77, 0.18);
+    color: #0F1F33;
+    transition: all 0.2s ease;
+}
+.form-input:focus {
+    outline: none;
+    border-color: #2B6AA0;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(59, 130, 196, 0.15);
+}
+
+/* Toast Notifikasi (Pengganti alert) */
+#toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background-color: #0B2C4D;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    opacity: 0;
+    transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 100;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+#toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+/* Project detail modal (slide-over) */
+.project-card {
+    font: inherit;
+    color: inherit;
+}
+.project-card:focus-visible,
+.project-modal button:focus-visible,
+.project-modal a:focus-visible {
+    outline: 2px solid #7EB0DB;
+    outline-offset: 2px;
+}
+
+.project-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    visibility: hidden;
+    pointer-events: none;
+}
+.project-modal.open {
+    visibility: visible;
+    pointer-events: auto;
+}
+.project-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(7, 20, 35, 0.45);
+    opacity: 0;
+    transition: opacity 0.28s ease;
+}
+.project-modal.open .project-modal-backdrop {
+    opacity: 1;
+}
+.project-modal-panel {
+    position: absolute;
+    background: linear-gradient(180deg, #F7FAFD 0%, #EDF4FA 100%);
+    border: 1px solid rgba(180, 210, 235, 0.8);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.28);
+    overflow-y: auto;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    padding: 1.25rem;
+    /* mobile: bottom sheet */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    max-height: 92vh;
+    border-radius: 28px 28px 0 0;
+    transform: translateY(100%);
+}
+.project-modal.open .project-modal-panel {
+    transform: translateY(0);
+}
+.project-modal-handle {
+    width: 44px;
+    height: 5px;
+    border-radius: 999px;
+    background: rgba(11, 44, 77, 0.2);
+    margin: 0 auto 1rem auto;
+}
+@media (min-width: 768px) {
+    .project-modal-panel {
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: auto;
+        width: min(620px, calc(100vw - 2rem));
+        max-height: none;
+        border-radius: 28px 0 0 28px;
+        transform: translateX(100%);
+        padding: 1.75rem;
+    }
+    .project-modal.open .project-modal-panel {
+        transform: translateX(0);
+    }
+    .project-modal-handle {
+        display: none;
+    }
+}
+
+.project-modal-media {
+    border-radius: 20px;
+    overflow: hidden;
+    background: #DEEAF4;
+    border: 1px solid rgba(59, 130, 196, 0.18);
+    min-height: 220px;
+}
+.project-modal-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    background: #DEEAF4;
+}
+.project-modal-image.hidden {
+    display: none;
+}
+.project-modal-fallback {
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    border: 2px dashed rgba(11, 44, 77, 0.18);
+    border-radius: 20px;
+    margin: 0;
+    background: linear-gradient(180deg, #EEF5FA 0%, #E6EFF7 100%);
+}
+.project-modal-fallback.hidden {
+    display: none;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
